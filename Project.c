@@ -1,23 +1,3 @@
-/*PROJECT 05 / STUDENT 05
-Patient Record Register
-Student name: ____________________ Roll no.: __________
-Objective
-Maintain basic patient registration details.
-Data to store
-Patient id, name, age, phone, complaint.
-Required features
-1. Register patients.
-2. List records.
-3. Search by ID.
-4. Edit details.
-5. Delete a record.
-C concepts practiced
-Variables, conditions, loops, functions, arrays, strings and structures.
-Validation and limits
-Check menu choices and input conversion. Use at most 50 records and reject duplicate IDs. Reject
-invalid values and keep the program running after an input error. Apply the input and numerical rules on
-page 3*/
-
 #include <stdio.h>
 struct patient{
 	int id;
@@ -165,16 +145,4 @@ int edit_details(int pid)
 		printf("Enter 4 for edit details.\n");
 	
 	}
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
 	
